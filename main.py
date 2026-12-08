@@ -3,7 +3,11 @@
 
 import os
 
-ENTRY = 'I asked my AI to write my diary, and now it remembers my childhood better than I do — it even added a dog we never had, and honestly, I miss him.'
+ENTRY = (
+    "I asked my AI to write my diary, and now it remembers my childhood "
+    "better than I do — it even added a dog we never had, and honestly, "
+    "I miss him every day."
+)
 
 
 def main() -> None:
